@@ -1088,5 +1088,8 @@
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.15.0",
     "vscode-extension-tester": "^8.28.1"
+  },
+  "optionalDependencies": {
+    "longmemory": "^2.1.6"
   }
 }

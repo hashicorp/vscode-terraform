@@ -1,0 +1,8 @@
+import { suite, test } from 'node:test';
+
+if (process.env.NODE_TEST_CONTEXT) {
+  globalThis.suite ??= suite;
+  globalThis.test ??= test;
+}
+
+export { createLongMemoryProvider } from './memoryProvider.ts';
